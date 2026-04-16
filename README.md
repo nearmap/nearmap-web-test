@@ -1,6 +1,10 @@
 # Take-Home Test: CMS-Driven Block Renderer
 
-At Nearmap, our marketing site is powered by a headless CMS. Content is structured as a list of **blocks** — each block is a JSON object with a `component` field that maps to a React component.
+At Nearmap, our public site is powered by a headless CMS. Content is structured as a list of **blocks** — each block is a JSON object with a `component` field that maps to a React component.
+
+The purpose of this assignment is to test your familiarity with Next.js, TypeScript, React, and component-driven architecture.
+
+We also encourage you to write tests where you see fit.
 
 Build a simple app using NextJS.
 
