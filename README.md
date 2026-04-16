@@ -6,6 +6,8 @@ The purpose of this assignment is to test your familiarity with Next.js, TypeScr
 
 We also encourage you to write tests where you see fit.
 
+## Task:
+
 Build a simple app using NextJS.
 
 Take a look at the [mock-wireframe.png](mock-wireframe.png) to get a feel for what we're after:
@@ -13,9 +15,8 @@ Take a look at the [mock-wireframe.png](mock-wireframe.png) to get a feel for wh
 ![Wireframe Mockup](mock-wireframe.png)
 
 
----
 
-## The application should:
+### The application should:
 
 - Use TypeScript throughout.
 - Load the page data from [`page.json`](page.json)
@@ -24,7 +25,6 @@ Take a look at the [mock-wireframe.png](mock-wireframe.png) to get a feel for wh
 - Allow the user to search blog posts by title using a search input and button. Matching posts are shown; the rest are hidden. Clearing the input restores all posts.
 - The content team creates and updates pages independently. The app should not need a developer to add a new page. The initial architecture should take this into account.
 
----
 
 ## Running your app
 
@@ -37,7 +37,6 @@ npm run dev
 
 If you have any further instructions, please include them in the project's `README.md`.
 
----
 
 ## Submission instructions
 
